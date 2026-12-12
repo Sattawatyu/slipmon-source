@@ -49,5 +49,8 @@ jobs:
         with:
           files: Slipmon.apk
           body: |
+            **Android:** download **Slipmon.apk** and open it to install (allow "install unknown apps" for your browser the first time).
+            **iPhone:** open https://sattawatyu.github.io/slipmon-source/ in Safari → Share → "Add to Home Screen".
+
             ดาวน์โหลด **Slipmon.apk** บนมือถือ Android แล้วกดเปิดเพื่อติดตั้ง (อนุญาต "ติดตั้งแอปที่ไม่รู้จัก" ให้เบราว์เซอร์ครั้งแรก)
-            iPhone: เปิดเว็บแอปใน Safari → แชร์ → "เพิ่มไปยังหน้าจอโฮม"
+            iPhone: เปิด https://sattawatyu.github.io/slipmon-source/ ใน Safari → แชร์ → "เพิ่มไปยังหน้าจอโฮม"
