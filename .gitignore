@@ -1,0 +1,9 @@
+art/raw/
+node_modules/
+*.log
+.DS_Store
+dist/
+build/
+*.apk
+android-keys/
+*.aab

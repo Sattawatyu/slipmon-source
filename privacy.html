@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slipmon · นโยบายความเป็นส่วนตัว / Privacy Policy</title>
+<link rel="icon" href="icons/icon-192.png">
+<style>
+  body { margin: 0; font: 16px/1.7 system-ui, "Noto Sans Thai", sans-serif; color: #3a2a4a; background: linear-gradient(160deg, #e9dcff, #ffe3f1 60%, #e3f4ff); min-height: 100vh; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 60px; }
+  .card { background: rgba(255,255,255,.7); border: 1px solid rgba(255,255,255,.9); border-radius: 24px; padding: 24px 26px; margin-bottom: 18px; box-shadow: 0 10px 30px rgba(120,90,180,.12); }
+  h1 { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; font-size: 26px; }
+  h1 img { width: 48px; height: 48px; border-radius: 14px; }
+  h2 { font-size: 19px; margin: 18px 0 6px; }
+  .muted { color: #7a6a90; font-size: 14px; }
+  a { color: #7b4cff; }
+</style>
+</head>
+<body>
+<main>
+  <div class="card">
+    <h1><img src="icons/icon-192.png" alt="">Slipmon · นโยบายความเป็นส่วนตัว</h1>
+    <p class="muted">ปรับปรุงล่าสุด 5 ธันวาคม 2569 · <a href="#en">English below</a></p>
+    <h2>สรุปสั้นๆ</h2>
+    <p>Slipmon เป็นแอปจดรายรับรายจ่ายที่ <b>เก็บข้อมูลทั้งหมดไว้ในเครื่องของคุณ</b> เราไม่มีเซิร์ฟเวอร์เก็บข้อมูลการเงินของผู้ใช้ และไม่ขายหรือแชร์ข้อมูลให้ใคร</p>
+    <h2>ข้อมูลที่แอปใช้</h2>
+    <ul>
+      <li><b>รายการรายรับรายจ่าย ข้อมูลมอนสเตอร์ และการตั้งค่า</b> เก็บในเบราว์เซอร์หรือในแอปบนเครื่องคุณ (localStorage / IndexedDB)</li>
+      <li><b>รูปสลิป</b> อ่านด้วย OCR บนเครื่องของคุณ ไม่ส่งรูปขึ้นเซิร์ฟเวอร์ แอปเก็บแค่รูปย่อขนาดเล็กไว้ดูย้อนหลัง</li>
+      <li>เพื่ออ่านสลิป แอปโหลดไฟล์โปรแกรมอ่านตัวอักษร (Tesseract.js) จาก cdn.jsdelivr.net ซึ่งเป็นการดาวน์โหลดไฟล์เท่านั้น ไม่มีการส่งข้อมูลของคุณออกไป</li>
+    </ul>
+    <h2>การลบข้อมูล</h2>
+    <p>กด “ลบข้อมูลทั้งหมด” ในหน้าตั้งค่า หรือถอนการติดตั้งแอป ข้อมูลในเครื่องจะหายทั้งหมด</p>
+    <h2>ติดต่อ</h2>
+    <p>slipmon.monster@gmail.com</p>
+  </div>
+  <div class="card" id="en">
+    <h1 style="font-size:22px">Privacy Policy (English)</h1>
+    <p><b>Slipmon keeps all your data on your device.</b> There is no Slipmon server that stores user data, and we never sell or share data.</p>
+    <ul>
+      <li>Transactions, monsters and settings are stored locally (localStorage / IndexedDB).</li>
+      <li>Slip images are read with on-device OCR and are never uploaded. Only a small thumbnail is kept.</li>
+      <li>The OCR engine (Tesseract.js) is downloaded from cdn.jsdelivr.net. That is a file download only; none of your data is sent.</li>
+      <li>Delete everything with “Delete all data” in Settings or by uninstalling. Contact: slipmon.monster@gmail.com</li>
+    </ul>
+  </div>
+  <p class="muted" style="text-align:center"><a href="./">← กลับไปที่แอป Slipmon</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "appId": "com.slipmon.app",
+  "appName": "Slipmon",
+  "webDir": "build/www",
+  "android": { "backgroundColor": "#f3eeff" },
+  "server": { "androidScheme": "https" }
+}

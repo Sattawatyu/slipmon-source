@@ -1,0 +1,12 @@
+<!doctype html><meta charset=utf-8><title>reset</title><p id=o>clearing…</p>
+<script>
+(async () => {
+  const o = document.getElementById("o");
+  const rs = await navigator.serviceWorker.getRegistrations(); for (const r of rs) await r.unregister();
+  const ks = await caches.keys(); for (const k of ks) await caches.delete(k);
+  const files = ["/", "/index.html", "/css/app.css","/js/app.js","/js/categorize.js","/js/clock.js","/js/cloud.js","/js/db.js","/js/game.js","/js/games/bingo.js","/js/games/board.js","/js/games/boardlogic.js","/js/games/catch.js","/js/games/guess.js","/js/games/match.js","/js/games/race.js","/js/games/registry.js","/js/games/xo.js","/js/i18n.js","/js/i18n_en.js","/js/insights.js","/js/limited.js","/js/monster.js","/js/pet.js","/js/props.js","/js/rig.js","/js/saving.js","/js/sharecard.js","/js/slip.js","/js/sound.js","/js/store.js","/js/toy.js","/js/traits.js","/js/widget.js"];
+  let n = 0; for (const f of files) { try { await fetch(f, { cache: "reload" }); n++; } catch {} }
+  o.textContent = "cleared " + rs.length + " workers, " + ks.length + " caches, refreshed " + n + " files";
+  window.__done = true;
+})();
+</script>

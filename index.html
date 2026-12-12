@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Slipmon · สแกนสลิป เลี้ยงมอน</title>
+  <meta name="description" content="แอปจดรายรับรายจ่ายด้วยการสแกนสลิป พร้อมเลี้ยงมอนสเตอร์น่ารักที่วิวัฒนาการตามนิสัยการใช้เงินของคุณ">
+  <meta name="theme-color" content="#b9a8ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171331" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@500;600;700&family=IBM+Plex+Sans+Thai+Looped:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="preload" as="image" href="assets/title.webp">
+</head>
+<body>
+  <div id="title" class="title" role="dialog" aria-label="Slipmon">
+    <div class="title-bg" aria-hidden="true"></div>
+    <img class="title-art" src="assets/title.webp" alt="Slipmon · สแกนสลิป เลี้ยงมอน">
+    <div class="title-foot">
+      <button class="title-start" type="button">แตะเพื่อเริ่ม ✨</button>
+      <span class="title-sub">สแกนสลิป · เลี้ยงมอน</span>
+    </div>
+  </div>
+  <div class="backdrop" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div class="brand"><img src="icons/icon-192.png" alt=""><b>Slipmon</b></div>
+      <div class="top-right">
+        <button class="icon-btn music-btn" id="musicBtn" aria-label="ปิดเพลง">🔊</button>
+        <button class="coin-pill gem-pill" id="gemPill" aria-label="เพชร"><span class="gem">💎</span><b id="gemCount">0</b></button>
+        <button class="coin-pill" data-go="shop" aria-label="เหรียญ เปิดร้านค้า"><span class="coin"></span><b id="coinCount">0</b></button>
+        <button class="icon-btn" data-go="settings" aria-label="ตั้งค่า">⚙️</button>
+      </div>
+    </header>
+    <main id="view" class="view" tabindex="-1"></main>
+    <nav class="tabbar" aria-label="เมนูหลัก">
+      <button data-go="home" class="on"><span>🏡</span>บ้าน</button>
+      <button data-go="list"><span>📒</span>รายการ</button>
+      <button data-go="scan" class="scan-btn" aria-label="สแกนสลิป"><span class="scan-ic">🧾</span></button>
+      <button data-go="stats"><span>📊</span>สรุป</button>
+      <button data-go="mons"><span>🥚</span>มอน</button>
+    </nav>
+  </div>
+  <div id="sheet" class="sheet" hidden></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <input id="filePick" type="file" accept="image/*" multiple hidden>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
